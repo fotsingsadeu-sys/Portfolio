@@ -1,7 +1,8 @@
 export default function Footer(){
     return(
-        <div>
-            <h1>MON FOOTER</h1>
+        <div className="bg-blue-950">
+            <hr/>
+            <h2 className="text-center mt-3 hover:text-white">© 2026. Tous droits réservés.</h2>
         </div>
     )
 }
